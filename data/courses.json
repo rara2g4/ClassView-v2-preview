@@ -1,0 +1,2482 @@
+{
+  "courses": [
+    {
+      "id": "web-programming",
+      "title": "Webプログラミング",
+      "summary": "Webサイトの仕組みを理解し、HTML・CSS・JavaScriptを使って自分のアイデアを形にする授業です。",
+      "category": "情報・デザイン",
+      "grade": "2年生",
+      "courseType": "選択",
+      "classStyle": "講義・演習",
+      "prerequisites": "基本的なPC操作",
+      "learningGoals": "Webページを構成する3つの言語の役割と、情報を分かりやすく届ける設計の基本を学びます。",
+      "classFlow": "短い解説と実演のあと、個人演習に取り組みます。節目ごとに作品を見せ合い、改善点を整理します。",
+      "outcomes": "目的に合わせた小規模なWebサイトを設計し、スマートフォンにも対応させて公開できるようになります。",
+      "topics": [
+        "HTMLによる文章構造の設計",
+        "CSSによるレイアウトとレスポンシブ対応",
+        "JavaScriptによる基本的な画面操作"
+      ],
+      "tools": [
+        "Visual Studio Code",
+        "Google Chrome",
+        "授業用サンプルコード"
+      ],
+      "assignments": [
+        "自己紹介ページの制作",
+        "地域や学校を紹介するミニサイト"
+      ],
+      "schedule": [
+        {
+          "session": "第1〜3回",
+          "title": "Webの基礎",
+          "description": "HTMLで文章の構造を作ります。"
+        },
+        {
+          "session": "第4〜7回",
+          "title": "見た目の設計",
+          "description": "CSSで読みやすいレイアウトを整えます。"
+        },
+        {
+          "session": "第8〜11回",
+          "title": "動きの追加",
+          "description": "JavaScriptの基本を学びます。"
+        },
+        {
+          "session": "第12〜15回",
+          "title": "作品制作",
+          "description": "企画から公開までを実践します。"
+        }
+      ],
+      "suitableFor": "Webサイトがどのように作られているか知りたい人や、デザインとプログラミングの両方を試してみたい人に向いています。",
+      "images": []
+    },
+    {
+      "id": "game-development",
+      "title": "ゲーム制作",
+      "summary": "企画、ルール設計、プログラミングを通して、遊べる2Dゲームを完成させます。",
+      "category": "ゲーム・CG",
+      "grade": "2・3年生",
+      "courseType": "選択",
+      "classStyle": "演習",
+      "prerequisites": "プログラミング基礎を履修していることが望ましい",
+      "learningGoals": "ゲームを構成する入力、動き、当たり判定、画面遷移、得点管理の仕組みを学びます。また、面白さを言葉で整理し、試遊結果をもとにルールや難易度を調整する制作過程も経験します。",
+      "classFlow": "前半は短いサンプルゲームを改造しながら機能ごとの実装を学びます。後半は個人で企画書を作り、試作品、試遊、改善を繰り返して完成版を制作します。授業の終わりには進捗を記録します。",
+      "outcomes": "ゲームエンジンの基本操作を理解し、画面上のキャラクターやオブジェクトをプログラムで制御できるようになります。目的に合わせて必要な機能を分解し、エラーを調べながら一つの作品にまとめる力が身につきます。",
+      "topics": [
+        "ゲーム企画とルール設計",
+        "キャラクターの移動と入力処理",
+        "当たり判定と得点管理",
+        "画面遷移と音の組み込み",
+        "試遊による難易度調整",
+        "作品の書き出しと発表"
+      ],
+      "tools": [
+        "2Dゲームエンジン",
+        "画像編集ソフトウェア",
+        "効果音素材集",
+        "授業用サンプルプロジェクト"
+      ],
+      "assignments": [
+        "サンプルゲームのルール改造",
+        "1画面で遊べるミニゲーム",
+        "オリジナル2Dゲームと企画書"
+      ],
+      "schedule": [
+        {
+          "session": "第1〜2回",
+          "title": "ゲームの構造",
+          "description": "既存作品を分析し、基本ルールを整理します。"
+        },
+        {
+          "session": "第3〜5回",
+          "title": "操作と動き",
+          "description": "入力処理とキャラクター制御を実装します。"
+        },
+        {
+          "session": "第6〜8回",
+          "title": "ゲーム機能",
+          "description": "当たり判定、得点、画面遷移を追加します。"
+        },
+        {
+          "session": "第9〜10回",
+          "title": "企画と試作",
+          "description": "オリジナル作品の核となる遊びを試作します。"
+        },
+        {
+          "session": "第11〜14回",
+          "title": "制作と改善",
+          "description": "試遊結果をもとに機能と難易度を調整します。"
+        },
+        {
+          "session": "第15回",
+          "title": "作品発表",
+          "description": "完成作品を紹介し、制作過程を振り返ります。"
+        }
+      ],
+      "suitableFor": "ゲームの遊びを考えることが好きな人、プログラムが動いた結果を画面ですぐ確かめたい人、細かな調整を繰り返しながら作品を完成させたい人に向いています。"
+    },
+    {
+      "id": "network-practice",
+      "title": "ネットワーク演習",
+      "summary": "小規模なネットワークを構築し、通信の基本を実機で確かめます。",
+      "category": "ネットワーク",
+      "grade": "2年生",
+      "courseType": "選択",
+      "classStyle": "演習",
+      "prerequisites": "コンピュータの基本操作",
+      "learningGoals": "機器を接続し、通信できるまでの基本を学びます。",
+      "classFlow": "手順を確認してから、ペアで設定と動作確認を行います。",
+      "outcomes": "基本的なネットワーク設定と接続確認ができるようになります。",
+      "topics": [
+        "IPアドレスと接続確認"
+      ]
+    },
+    {
+      "academicYear": "2026",
+      "assignments": [
+        "分野別確認問題",
+        "過去問題の解答と誤答分析",
+        "個人学習計画の更新"
+      ],
+      "category": "資格対策",
+      "classFlow": "各回の要点を確認したあと、例題と過去問題に取り組みます。誤答は分野別に記録し、一定期間後に解き直します。進度に応じて個人ごとの重点分野を設定します。",
+      "classStyle": "講義・演習",
+      "courseType": "選択",
+      "grade": "1〜3年生",
+      "id": "fe-exam-preparation",
+      "images": [],
+      "instructor": null,
+      "learningGoals": "コンピュータの構成、アルゴリズム、ネットワーク、データベース、セキュリティ、プロジェクト管理など、試験範囲を分野ごとに関連づけて理解します。正解を覚えるだけでなく、選択肢の根拠を説明できる状態を目指します。",
+      "outcomes": "問題文から問われている分野を判断し、必要な知識や計算方法を選んで解答できるようになります。学習計画を立て、苦手分野を把握して継続的に復習する方法も身につきます。",
+      "prerequisites": "情報分野の基礎科目を履修していることが望ましい",
+      "schedule": [],
+      "suitableFor": "資格取得を目標に、授業外でも短時間の復習を継続できる人に向いています。",
+      "summary": "基本情報技術者試験で問われる知識を整理し、問題演習を通して理解を定着させます。",
+      "title": "基本情報技術者試験対策",
+      "tools": [
+        "試験対策テキスト",
+        "過去問題集",
+        "学習記録シート"
+      ],
+      "topics": [
+        "コンピュータ構成とOS",
+        "基礎理論とアルゴリズム",
+        "ネットワークとセキュリティ",
+        "データベースとSQL",
+        "ソフトウェア開発",
+        "マネジメントとストラテジ"
+      ]
+    },
+    {
+      "id": "database-basics",
+      "title": "データベース基礎",
+      "summary": "情報を安全で扱いやすい形に整理し、SQLで必要なデータを取り出す方法を学びます。",
+      "category": "情報システム",
+      "grade": "2年生",
+      "courseType": "選択",
+      "classStyle": "講義・演習",
+      "prerequisites": "表計算ソフトの基本操作",
+      "learningGoals": "表、行、列、主キー、関連といったデータベースの基本概念と、重複や矛盾を減らす設計の考え方を学びます。",
+      "classFlow": "身近なデータを例に設計を考え、SQLを書いて結果を確認します。各テーマの最後に短い確認課題を行います。",
+      "outcomes": "要件から必要なデータ項目を整理し、小規模なデータベースを設計して、検索・追加・更新の基本操作ができるようになります。",
+      "topics": [
+        "データベースの役割",
+        "テーブル設計と主キー",
+        "SELECT文による検索",
+        "複数テーブルの結合",
+        "データの追加・更新・削除"
+      ],
+      "tools": [
+        "SQLite",
+        "データベース操作用GUIツール",
+        "演習用データセット"
+      ],
+      "assignments": [
+        "図書貸出データの検索",
+        "小規模な商品管理データベースの設計"
+      ],
+      "schedule": [],
+      "images": []
+    },
+    {
+      "id": "web-design",
+      "title": "Webデザイン",
+      "summary": "文字、色、写真、余白を組み合わせ、内容が伝わるWebページを設計します。",
+      "category": "情報・デザイン",
+      "grade": "1・2年生",
+      "courseType": "選択",
+      "classStyle": "演習",
+      "prerequisites": "基本的なPC操作",
+      "learningGoals": "情報の優先順位、視線の流れ、文字の読みやすさ、配色、画像の扱いを学びます。見た目の好みだけでなく、利用者と目的に合っているかを根拠とともに考えます。",
+      "classFlow": "事例分析と短いデザイン演習を繰り返したあと、与えられた情報を整理してWebページのデザイン案を制作します。途中で相互講評を行い、改善点を反映します。",
+      "outcomes": "伝える相手と目的を整理し、読みやすい文字サイズ、配色、余白を選んでWebページの画面案を作れるようになります。HTMLとCSSで再現できる構成も意識できるようになります。",
+      "topics": [
+        "情報の優先順位とレイアウト",
+        "文字の選び方と読みやすさ",
+        "配色とコントラスト",
+        "写真や図版の扱い",
+        "スマートフォン画面の設計",
+        "アクセシビリティの基礎"
+      ],
+      "tools": [
+        "ブラウザ上のデザインツール",
+        "画像編集ソフトウェア",
+        "配色・文字サイズ確認ツール"
+      ],
+      "assignments": [
+        "既存ページのデザイン分析",
+        "イベント告知ページの画面案",
+        "スマートフォン版を含むサイトデザイン"
+      ],
+      "suitableFor": "情報を整理して見やすくすることに興味がある人や、制作物について理由を説明しながら改善したい人に向いています。",
+      "images": [
+        {
+          "src": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+          "alt": "ノートパソコンを使って制作する様子",
+          "caption": "画面案を確認しながら、文字や余白を調整します。"
+        }
+      ]
+    },
+    {
+      "id": "ai-practice",
+      "title": "AI活用演習",
+      "summary": "生成AIを学習や制作に活用し、出力を検証しながら目的に合う使い方を考えます。",
+      "category": "AI・データ",
+      "grade": "2・3年生",
+      "courseType": "選択",
+      "classStyle": "講義・演習",
+      "prerequisites": "",
+      "learningGoals": "生成AIの得意なことと苦手なこと、指示の組み立て方、出力内容を確かめる必要性、著作権や個人情報への配慮を学びます。",
+      "classFlow": "テーマごとに複数の指示を比較し、結果の違いを記録します。得られた文章やアイデアはそのまま使わず、根拠を確認して修正します。",
+      "outcomes": "目的に応じた指示を作成し、AIの出力に含まれる誤りや不足を確認したうえで、学習や制作の補助として利用できるようになります。",
+      "topics": [
+        "生成AIの基本的な仕組み",
+        "目的と条件を伝える指示の作り方",
+        "情報の確認と出典の扱い",
+        "個人情報・著作権・公平性への配慮"
+      ],
+      "tools": [
+        "学校指定の生成AIサービス",
+        "情報確認用の資料・検索サービス"
+      ],
+      "schedule": [
+        {
+          "session": "前半",
+          "title": "基本と検証",
+          "description": "出力の特徴を比較し、確認方法を学びます。"
+        },
+        {
+          "session": "後半",
+          "title": "活用課題",
+          "description": "学習または制作の課題にAIを取り入れます。"
+        }
+      ]
+    },
+    {
+      "id": "group-project",
+      "title": "グループ制作",
+      "summary": "チームで課題を見つけ、企画から発表まで役割を分担して一つのデジタル作品を制作します。",
+      "category": "総合制作",
+      "grade": "3年生",
+      "courseType": "必修",
+      "classStyle": "グループワーク",
+      "prerequisites": "各自の専門分野に関する基礎科目",
+      "learningGoals": "利用者の困りごとを調査して制作の目的を定め、チームで合意を取りながら計画を進める方法を学びます。作業分担だけでなく、進捗共有、記録、レビュー、変更への対応も実践します。",
+      "classFlow": "3〜5人のチームでテーマを選び、調査、企画、試作、制作、利用者テスト、発表の順に進めます。週ごとに目標と担当を確認し、短い定例で困りごとを共有します。節目では他チームと成果物を見せ合います。",
+      "outcomes": "自分の担当作業を期限と品質を意識して進めるとともに、他の担当とのつながりを理解して相談できるようになります。制作物の目的、工夫、改善過程を資料にまとめ、相手に合わせて発表する力も身につきます。",
+      "topics": [
+        "課題発見と利用者への聞き取り",
+        "企画書と制作スケジュール",
+        "役割分担と進捗共有",
+        "試作品による早期検証",
+        "レビューと変更管理",
+        "発表資料とデモンストレーション"
+      ],
+      "tools": [
+        "チーム共有用ドキュメント",
+        "タスク管理ボード",
+        "各チームの制作内容に応じたソフトウェア"
+      ],
+      "assignments": [
+        "課題調査メモと企画書",
+        "動作や利用方法を確認できる試作品",
+        "完成作品、発表資料、個人振り返り"
+      ],
+      "schedule": [
+        {
+          "session": "第1〜3回",
+          "title": "調査と企画",
+          "description": "対象者の課題を整理し、制作テーマを決めます。"
+        },
+        {
+          "session": "第4〜6回",
+          "title": "試作",
+          "description": "中心となる機能や表現を小さく作って確かめます。"
+        },
+        {
+          "session": "第7〜12回",
+          "title": "制作",
+          "description": "担当を分けて実装し、定期的に統合します。"
+        },
+        {
+          "session": "第13〜14回",
+          "title": "検証と改善",
+          "description": "第三者に使ってもらい、問題を修正します。"
+        },
+        {
+          "session": "第15回",
+          "title": "成果発表",
+          "description": "作品と制作過程を発表します。"
+        }
+      ],
+      "suitableFor": "自分の専門を生かしながら他の人の考えも取り入れたい人、相談や記録を大切にして長期間の制作を進めたい人に向いています。",
+      "images": []
+    },
+    {
+      "id": "asd",
+      "title": "統計基礎",
+      "summary": "ビッグデータを取り扱う上で必要な統計の知識を身につける授業です。",
+      "category": "",
+      "grade": "2",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": "ビッグデータを取り扱う上で必要な統計の知識を身につけることができるようになる。統計の学習に多く出現してくる基本的な用語について概論・概念を理解し、終盤の演習をとおして知識の理解を深める。",
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [
+        "パーセント、平均値、中央値、最頻値、標準偏差",
+        "信頼区間とp値",
+        "パラメトリック検定",
+        "ノンパラメトリック検定",
+        "オッズ比",
+        "相関と回帰",
+        "ROC解析（感度、特異度と予測値）",
+        "統計解析演習"
+      ],
+      "tools": [
+        "日本統計学会公式認定　統計検定　3級・4級　公式問題集[CBT対応版]"
+      ],
+      "assignments": [],
+      "schedule": [
+        {
+          "session": "1〜2",
+          "title": "パーセント、平均値、中央値、最頻値、標準偏差"
+        },
+        {
+          "session": "3〜4",
+          "title": "信頼区間とp値 ①"
+        },
+        {
+          "session": "5〜6",
+          "title": "信頼区間とp値 ②"
+        },
+        {
+          "session": "7〜8",
+          "title": "パラメトリック検定 二群間の平均値の差の検定: t検定"
+        },
+        {
+          "session": "9〜10",
+          "title": "パラメトリック検定 多群間の平均値の差の検定: 分散分析 ①"
+        },
+        {
+          "session": "11〜12",
+          "title": "パラメトリック検定 多群間の平均値の差の検定: 分散分析 ②"
+        },
+        {
+          "session": "13〜14",
+          "title": "ノンパラメトリック検定 分布の差の検定: 二群間検定 マン-ホイットニーU検定とウィルコクソン符号順位付き検定"
+        },
+        {
+          "session": "15〜16",
+          "title": "ノンパラメトリック検定 分布の差の検定: 多群間検定; クラスカル・ウォーリス検定とフリードマン検定"
+        },
+        {
+          "session": "17〜18",
+          "title": "パラメトリック検定 比率の差の検定: χ二乗検定とフィッシャー直接確率検定"
+        },
+        {
+          "session": "19〜20",
+          "title": "オッズ比"
+        },
+        {
+          "session": "21〜22",
+          "title": "相関と回帰"
+        },
+        {
+          "session": "23〜24",
+          "title": "ROC解析（感度、特異度と予測値）"
+        },
+        {
+          "session": "25〜26",
+          "title": "統計解析演習 ①"
+        },
+        {
+          "session": "27〜28",
+          "title": "統計解析演習 ②"
+        },
+        {
+          "session": "29〜30",
+          "title": "統計解析演習 ③"
+        }
+      ],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "assignments": [
+        "レポート",
+        "プレゼン"
+      ],
+      "category": "eスポーツ",
+      "classFlow": "授業は、ゲームシステムや基本的な戦術についての解説と、トレーニングモードおよび対人戦を用いた実践を組み合わせて進める。\n\n序盤では、移動、防御、通常技、必殺技、ドライブシステムなどの基本事項を確認する。その後、対空、牽制、差し返し、起き攻め、防御といった対戦に必要となる代表的な場面について学習する。\n\n実践では受講者同士の対戦やリプレイの振り返りを行い、「なぜ攻撃が当たったのか」「なぜダメージを受けたのか」「次に同じ状況になった場合どう対応するか」を考察する。必要に応じてトレーニングモードを活用し、各自が課題を設定して反復練習を行う。",
+      "classStyle": "講義・演習",
+      "courseType": "選択",
+      "grade": "3",
+      "id": "i-dont-know",
+      "images": [],
+      "learningGoals": "本授業では、対戦格闘ゲーム『ストリートファイター6』を題材に、基本操作、キャラクターの特性、対戦における攻防の考え方を体系的に学ぶ。単に技を出すことだけを目的とせず、「相手の行動を観察し、予測し、それに応じて自分の行動を選択する」という対戦ゲーム特有の思考を身につけることを目標とする。\n\n授業を通して、基本的な操作やシステムを理解するとともに、対戦中の状況判断、リスクとリターンを考えた行動選択、自身の試合内容を振り返り改善する力を養う。",
+      "outcomes": "授業終了時には、『ストリートファイター6』の基本的なゲームシステムを理解し、自分で選択したキャラクターを用いて基本的な対戦を行えるようになる。\n\nまた、対戦中に相手の行動や状況を観察し、攻撃・防御・待機などの選択肢から適切な行動を判断できるようになることを目指す。\n\nさらに、自身の対戦を振り返って課題を発見し、トレーニングモードやリプレイを利用して改善方法を考えるなど、対戦ゲームを自律的に上達していくための基本的な学習方法を身につける。",
+      "prerequisites": null,
+      "schedule": [
+        {
+          "session": "1",
+          "title": "オリエンテーションとゲームの基本操作"
+        },
+        {
+          "session": "2",
+          "title": "キャラクター選択と基本技の理解"
+        },
+        {
+          "session": "3",
+          "title": "通常技と必殺技の使い分け"
+        },
+        {
+          "session": "4",
+          "title": "簡単なコンボ練習"
+        },
+        {
+          "session": "5",
+          "title": "ガードと反撃の基本"
+        },
+        {
+          "session": "6",
+          "title": "立ち回りと間合いの管理"
+        },
+        {
+          "session": "7",
+          "title": "必殺技キャンセルとコンボ延長"
+        },
+        {
+          "session": "8",
+          "title": "起き攻めと崩しの基本"
+        },
+        {
+          "session": "9",
+          "title": "リプレイ分析の方法"
+        },
+        {
+          "session": "10",
+          "title": "オンラインマッチでの実践練習"
+        },
+        {
+          "session": "11",
+          "title": "フレームデータの理解"
+        },
+        {
+          "session": "12",
+          "title": "投げと投げ抜けの応用"
+        },
+        {
+          "session": "13",
+          "title": "ヒット確認の習得"
+        },
+        {
+          "session": "14",
+          "title": "集中力を鍛えるメンタルトレーニング"
+        },
+        {
+          "session": "15",
+          "title": "中級者向けトーナメント模擬試合"
+        },
+        {
+          "session": "16",
+          "title": "キャラクターごとの対策研究"
+        },
+        {
+          "session": "17",
+          "title": "画面端の攻防"
+        },
+        {
+          "session": "18",
+          "title": "必殺技とスーパーアーツの効果的な使用"
+        },
+        {
+          "session": "19",
+          "title": "大会ルールの理解"
+        },
+        {
+          "session": "20",
+          "title": "オフライン対戦会の実践練習"
+        },
+        {
+          "session": "21",
+          "title": "試合の心理戦を強化する"
+        },
+        {
+          "session": "22",
+          "title": "練習プランの構築"
+        },
+        {
+          "session": "23",
+          "title": "メディア対応とプロ意識の形成"
+        },
+        {
+          "session": "24",
+          "title": "トッププレイヤーのリプレイ分析"
+        },
+        {
+          "session": "25",
+          "title": "大会形式の模擬試合"
+        },
+        {
+          "session": "26",
+          "title": "フットシーとリスク管理の応用"
+        },
+        {
+          "session": "27",
+          "title": "課題分析と最終調整"
+        },
+        {
+          "session": "28",
+          "title": "オンラインとオフラインの違いを克服"
+        },
+        {
+          "session": "29",
+          "title": "プロシーンへのステップアップガイド"
+        },
+        {
+          "session": "30",
+          "title": "修了試験: 実戦評価とメンタルチェック"
+        }
+      ],
+      "suitableFor": "初心者・中級者",
+      "summary": "競技シーンで活躍できるスキルとマインドセットを養成する授業です。",
+      "title": "FTG 5",
+      "tools": [],
+      "topics": [
+        "ゲームの基本操作",
+        "キャラクター選択と基本技",
+        "通常技と必殺技",
+        "コンボ",
+        "ガードと反撃",
+        "立ち回りと間合いの管理",
+        "起き攻めと崩し",
+        "リプレイ分析",
+        "オンラインマッチ",
+        "フレームデータ",
+        "投げと投げ抜け",
+        "ヒット確認",
+        "メンタルトレーニング",
+        "キャラクターごとの対策研究",
+        "画面端の攻防",
+        "スーパーアーツ",
+        "大会ルール",
+        "オフライン対戦",
+        "試合の心理戦",
+        "練習プラン",
+        "メディア対応とプロ意識",
+        "フットシーとリスク管理",
+        "課題分析と最終調整",
+        "オンラインとオフラインの違い",
+        "プロシーンへのステップアップ"
+      ]
+    },
+    {
+      "academicYear": "2026",
+      "assignments": [
+        "基本情報技術者試験の各分野に対応した練習問題・過去問題演習",
+        "科目B形式を意識したアルゴリズム等の問題演習"
+      ],
+      "category": "資格対策",
+      "classFlow": "各分野の内容を教材に沿って学習し、科目B対策や試験対策を組み合わせながら理解を確認します。アルゴリズムや基礎理論から始め、システム開発、ネットワーク、コンピュータ構成、情報セキュリティ、データベースなど複数分野を順に扱います。過去問題集などを活用した問題演習を通して、試験形式に対応するための理解を深めます。",
+      "classStyle": "講義・演習",
+      "courseType": "選択",
+      "grade": "1",
+      "id": "kihon",
+      "images": [],
+      "instructor": "本多　利恵",
+      "learningGoals": "国家資格であるIPAの基本情報技術者資格の合格を目指します。アルゴリズム、基礎理論、システム開発技術、ネットワーク技術、コンピュータ構成要素、情報セキュリティ、データベース技術、ソフトウエアとマルチメディア、システム構成要素など、試験で扱われる幅広い分野を学びます。科目B対策や試験対策を通して、資格取得に必要な知識の理解を深めます。",
+      "outcomes": "基本情報技術者試験で扱われるアルゴリズム、基礎理論、システム開発、ネットワーク、コンピュータ構成、情報セキュリティ、データベース、ソフトウエア、システム構成などの主要分野について基礎知識を身につける。",
+      "prerequisites": "ITパスポートより難易度の高い内容を扱うため、ITパスポート相当の基礎的なIT知識があると学習を進めやすくなります。アルゴリズム・SQL・セキュリティ・プログラミング系の授業を並行して受講することも推奨します。",
+      "schedule": [
+        {
+          "session": "1",
+          "title": "授業ガイダンス・資格について"
+        },
+        {
+          "session": "2",
+          "title": "4章アルゴリズム"
+        },
+        {
+          "session": "3",
+          "title": "科目B対策"
+        },
+        {
+          "session": "4",
+          "title": "4章アルゴリズム"
+        },
+        {
+          "session": "5",
+          "title": "科目B対策"
+        },
+        {
+          "session": "6",
+          "title": "4章アルゴリズム"
+        },
+        {
+          "session": "7",
+          "title": "科目B対策"
+        },
+        {
+          "session": "8",
+          "title": "4章アルゴリズム"
+        },
+        {
+          "session": "9",
+          "title": "3章基礎理論"
+        },
+        {
+          "session": "10",
+          "title": "科目B対策"
+        },
+        {
+          "session": "11",
+          "title": "3章基礎理論"
+        },
+        {
+          "session": "12",
+          "title": "9章　システム開発技術"
+        },
+        {
+          "session": "13",
+          "title": "3章基礎理論"
+        },
+        {
+          "session": "14",
+          "title": "9章　システム開発技術・中間テスト"
+        },
+        {
+          "session": "15",
+          "title": "7章　ネットワーク技術"
+        },
+        {
+          "session": "16",
+          "title": "1章　コンピュータ構成要素"
+        },
+        {
+          "session": "17",
+          "title": "7章　ネットワーク技術"
+        },
+        {
+          "session": "18",
+          "title": "1章　コンピュータ構成要素"
+        },
+        {
+          "session": "19",
+          "title": "7章　ネットワーク技術"
+        },
+        {
+          "session": "20",
+          "title": "1章　コンピュータ構成要素"
+        },
+        {
+          "session": "21",
+          "title": "8章　情報セキュリティ"
+        },
+        {
+          "session": "22",
+          "title": "6章　データベース技術"
+        },
+        {
+          "session": "23",
+          "title": "8章　情報セキュリティ"
+        },
+        {
+          "session": "24",
+          "title": "6章　データベース技術"
+        },
+        {
+          "session": "25",
+          "title": "8章　情報セキュリティ"
+        },
+        {
+          "session": "26",
+          "title": "2章　ソフトウエアとマルチメディア"
+        },
+        {
+          "session": "27",
+          "title": "5章　システム構成要素"
+        },
+        {
+          "session": "28",
+          "title": "2章　ソフトウエアとマルチメディア"
+        },
+        {
+          "session": "29",
+          "title": "5章　システム構成要素"
+        },
+        {
+          "session": "30",
+          "title": "試験対策"
+        }
+      ],
+      "suitableFor": "基本情報技術者資格の合格を目指す学生。ITの知識を身に着けたい学生。",
+      "summary": "基本情報技術者資格の合格を目指し、試験で扱われる幅広いIT分野を学ぶ授業です。",
+      "title": "基本情報 1",
+      "tools": [
+        "かんたん合格 基本情報技術者過去問題集 令和7年度",
+        "令和07年 イメージ＆クレバー方式でよくわかる かやのき先生の基本情報技術者教室"
+      ],
+      "topics": [
+        "アルゴリズム",
+        "科目B対策",
+        "基礎理論",
+        "システム開発技術",
+        "ネットワーク技術",
+        "コンピュータ構成要素",
+        "情報セキュリティ",
+        "データベース技術",
+        "ソフトウエアとマルチメディア",
+        "システム構成要素",
+        "試験対策"
+      ]
+    },
+    {
+      "academicYear": "2026",
+      "assignments": [
+        "基本情報技術者試験の各分野に対応した練習問題・過去問題演習",
+        "科目B形式を意識したアルゴリズム等の問題演習"
+      ],
+      "category": "資格対策",
+      "classFlow": "各分野の知識を教材に沿って学び、科目B対策や試験対策を組み合わせながら理解を確認します。アルゴリズムや基礎理論から始め、システム開発、ネットワーク、コンピュータ構成、情報セキュリティ、データベースなど複数分野を順に扱います。過去問題集を活用した問題演習を通して、資格試験に必要な知識の定着を図ります。",
+      "classStyle": "講義・演習",
+      "courseType": "選択",
+      "grade": "1",
+      "id": "kihon2",
+      "images": [],
+      "instructor": "本多　利恵",
+      "learningGoals": "国家資格であるIPAの基本情報技術者資格の合格を目指します。ITパスポートよりかなり難しい内容を扱い、アルゴリズム、基礎理論、システム開発技術、ネットワーク技術、コンピュータ構成要素、情報セキュリティ、データベース技術、ソフトウエアとマルチメディア、システム構成要素などを学びます。様々な分野の問題が出題されるため、アルゴリズム・SQL・セキュリティ・プログラミング系の授業を並行して受講すると理解が深まります。",
+      "outcomes": "基本情報技術者試験で扱われるアルゴリズム、基礎理論、システム開発、ネットワーク、コンピュータ構成、情報セキュリティ、データベース、ソフトウエア、システム構成などの主要分野について基礎知識を身につける。",
+      "prerequisites": "ITパスポート相当の基礎的なIT知識があると学習を進めやすくなります。アルゴリズム・SQL・セキュリティ・プログラミング系の授業を並行して受講することも推奨します。",
+      "schedule": [
+        {
+          "session": "1",
+          "title": "授業ガイダンス・資格について"
+        },
+        {
+          "session": "2",
+          "title": "4章アルゴリズム"
+        },
+        {
+          "session": "3",
+          "title": "科目B対策"
+        },
+        {
+          "session": "4",
+          "title": "4章アルゴリズム"
+        },
+        {
+          "session": "5",
+          "title": "科目B対策"
+        },
+        {
+          "session": "6",
+          "title": "4章アルゴリズム"
+        },
+        {
+          "session": "7",
+          "title": "科目B対策"
+        },
+        {
+          "session": "8",
+          "title": "4章アルゴリズム"
+        },
+        {
+          "session": "9",
+          "title": "3章基礎理論"
+        },
+        {
+          "session": "10",
+          "title": "科目B対策"
+        },
+        {
+          "session": "11",
+          "title": "3章基礎理論"
+        },
+        {
+          "session": "12",
+          "title": "9章　システム開発技術"
+        },
+        {
+          "session": "13",
+          "title": "3章基礎理論"
+        },
+        {
+          "session": "14",
+          "title": "9章　システム開発技術・中間テスト"
+        },
+        {
+          "session": "15",
+          "title": "7章　ネットワーク技術"
+        },
+        {
+          "session": "16",
+          "title": "1章　コンピュータ構成要素"
+        },
+        {
+          "session": "17",
+          "title": "7章　ネットワーク技術"
+        },
+        {
+          "session": "18",
+          "title": "1章　コンピュータ構成要素"
+        },
+        {
+          "session": "19",
+          "title": "7章　ネットワーク技術"
+        },
+        {
+          "session": "20",
+          "title": "1章　コンピュータ構成要素"
+        },
+        {
+          "session": "21",
+          "title": "8章　情報セキュリティ"
+        },
+        {
+          "session": "22",
+          "title": "6章　データベース技術"
+        },
+        {
+          "session": "23",
+          "title": "8章　情報セキュリティ"
+        },
+        {
+          "session": "24",
+          "title": "6章　データベース技術"
+        },
+        {
+          "session": "25",
+          "title": "8章　情報セキュリティ"
+        },
+        {
+          "session": "26",
+          "title": "2章　ソフトウエアとマルチメディア"
+        },
+        {
+          "session": "27",
+          "title": "5章　システム構成要素"
+        },
+        {
+          "session": "28",
+          "title": "2章　ソフトウエアとマルチメディア"
+        },
+        {
+          "session": "29",
+          "title": "5章　システム構成要素"
+        },
+        {
+          "session": "30",
+          "title": "試験対策"
+        }
+      ],
+      "suitableFor": "基本情報技術者資格の合格を目指す学生。",
+      "summary": "基本情報技術者資格の合格を目指し、試験で扱われる幅広いIT分野を学ぶ授業です。",
+      "title": "基本情報 1",
+      "tools": [
+        "かんたん合格 基本情報技術者過去問題集 令和7年度",
+        "令和07年 イメージ＆クレバー方式でよくわかる かやのき先生の基本情報技術者教室"
+      ],
+      "topics": [
+        "アルゴリズム",
+        "科目B対策",
+        "基礎理論",
+        "システム開発技術",
+        "ネットワーク技術",
+        "コンピュータ構成要素",
+        "情報セキュリティ",
+        "データベース技術",
+        "ソフトウエアとマルチメディア",
+        "システム構成要素",
+        "試験対策"
+      ]
+    },
+    {
+      "id": "ai-application-a",
+      "title": "AI応用[A]",
+      "summary": "",
+      "category": "",
+      "grade": "2",
+      "academicYear": "2025",
+      "instructor": "成田",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "after-effects-a",
+      "title": "After Effects[A]",
+      "summary": "",
+      "category": "",
+      "grade": "2",
+      "academicYear": "2025",
+      "instructor": "中野",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "after-effects-c",
+      "title": "After Effects[C]",
+      "summary": "",
+      "category": "",
+      "grade": "3",
+      "academicYear": "2025",
+      "instructor": "中野",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "blender-b-d",
+      "title": "Blender[B][D]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "大澤",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "fps-b-d",
+      "title": "FPS[B][D]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "辻",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "html-css-b",
+      "title": "HTML・CSS[B]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "長濵",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "it-certification",
+      "title": "IT資格",
+      "summary": "",
+      "category": "",
+      "grade": "1",
+      "academicYear": "2025",
+      "instructor": "本多",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "illustrator-b-d",
+      "title": "Illustrator[B][D]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "深沢",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "moba-b-d",
+      "title": "MOBA[B][D]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "細川亮",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "office",
+      "title": "Office",
+      "summary": "",
+      "category": "",
+      "grade": "1",
+      "academicYear": "2025",
+      "instructor": "太田",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "photoshop-b-d",
+      "title": "Photoshop[B][D]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "中野",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "python-application-b",
+      "title": "Python応用[B]",
+      "summary": "",
+      "category": "",
+      "grade": "2",
+      "academicYear": "2025",
+      "instructor": "成田",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "unity-b",
+      "title": "Unity[B]",
+      "summary": "",
+      "category": "",
+      "grade": "2",
+      "academicYear": "2025",
+      "instructor": "蒲田",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "vr-production-b-d",
+      "title": "VR制作[B][D]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "小野寺",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "web-production-a",
+      "title": "WEB制作[A]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "長濵",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "event-planning-c",
+      "title": "イベント企画[C]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "eek",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "event-planning-operation-a",
+      "title": "イベント企画・運営[A]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "eek",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "event-operation-c",
+      "title": "イベント運営[C]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "eek",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "career-design-1",
+      "title": "キャリアデザイン1",
+      "summary": "",
+      "category": "",
+      "grade": "1",
+      "academicYear": "2025",
+      "instructor": "専任",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "career-design-c-grade-2",
+      "title": "キャリアデザイン[C](2年)",
+      "summary": "",
+      "category": "",
+      "grade": "2",
+      "academicYear": "2025",
+      "instructor": "専任",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "career-design-c-grade-3",
+      "title": "キャリアデザイン[C](3年)",
+      "summary": "",
+      "category": "",
+      "grade": "3",
+      "academicYear": "2025",
+      "instructor": "専任",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "game-development-b-d",
+      "title": "ゲーム制作[B][D]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "蒲田",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "communication-1",
+      "title": "コミュニケーション1",
+      "summary": "",
+      "category": "",
+      "grade": "1",
+      "academicYear": "2025",
+      "instructor": "小黒",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "server-application",
+      "title": "サーバー応用",
+      "summary": "",
+      "category": "",
+      "grade": "2",
+      "academicYear": "2025",
+      "instructor": "細川聡",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "system-development-a-c",
+      "title": "システム開発[A][C]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "成田",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "security-basics",
+      "title": "セキュリティ基礎",
+      "summary": "",
+      "category": "",
+      "grade": "2",
+      "academicYear": "2025",
+      "instructor": "齋藤聖",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "security-operations",
+      "title": "セキュリティ運用",
+      "summary": "",
+      "category": "",
+      "grade": "3",
+      "academicYear": "2025",
+      "instructor": "阿部",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "design-production-a-c",
+      "title": "デザイン制作[A][C]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "菊池・深沢",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "drawing-b",
+      "title": "デッサン[B]",
+      "summary": "",
+      "category": "",
+      "grade": "2",
+      "academicYear": "2025",
+      "instructor": "戸山",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "drawing-d",
+      "title": "デッサン[D]",
+      "summary": "",
+      "category": "",
+      "grade": "3",
+      "academicYear": "2025",
+      "instructor": "戸山",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "data-analysis-d",
+      "title": "データ分析[D]",
+      "summary": "",
+      "category": "",
+      "grade": "3",
+      "academicYear": "2025",
+      "instructor": "尻枝",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "drone-programming",
+      "title": "ドローンプログラミング",
+      "summary": "",
+      "category": "",
+      "grade": "2",
+      "academicYear": "2025",
+      "instructor": "CDP",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "drone-application-a",
+      "title": "ドローン応用[A]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "CDP",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "drone-introduction",
+      "title": "ドローン概論",
+      "summary": "",
+      "category": "",
+      "grade": "1",
+      "academicYear": "2025",
+      "instructor": "CDP",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "drone-advanced-b",
+      "title": "ドローン特講[B]",
+      "summary": "",
+      "category": "",
+      "grade": "3",
+      "academicYear": "2025",
+      "instructor": "CDP",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "pilot-skills-d",
+      "title": "パイロットスキル[D]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "CDP",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "programming-basics",
+      "title": "プログラミング基礎",
+      "summary": "",
+      "category": "",
+      "grade": "1",
+      "academicYear": "2025",
+      "instructor": "本多",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "marketing",
+      "title": "マーケティング",
+      "summary": "",
+      "category": "",
+      "grade": "2",
+      "academicYear": "2025",
+      "instructor": "中田",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "robotics-introduction",
+      "title": "ロボット工学入門",
+      "summary": "",
+      "category": "",
+      "grade": "1",
+      "academicYear": "2025",
+      "instructor": "渥美",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "general-education",
+      "title": "一般教養",
+      "summary": "",
+      "category": "",
+      "grade": "1",
+      "academicYear": "2025",
+      "instructor": "専任",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "graduation-project-a-b",
+      "title": "卒業制作[A][B]",
+      "summary": "",
+      "category": "",
+      "grade": "3",
+      "academicYear": "2025",
+      "instructor": "専任",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "information-security-practice-b-d",
+      "title": "情報セキュリティ演習[B][D]",
+      "summary": "",
+      "category": "",
+      "grade": "2,3",
+      "academicYear": "2025",
+      "instructor": "阿部",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "integrated-learning",
+      "title": "総合学習",
+      "summary": "",
+      "category": "",
+      "grade": "1",
+      "academicYear": "2025",
+      "instructor": "複数",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "advancement-project-a-b",
+      "title": "進級制作[A][B]",
+      "summary": "",
+      "category": "",
+      "grade": "2",
+      "academicYear": "2025",
+      "instructor": "専任",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "streaming-a",
+      "title": "配信[A]",
+      "summary": "",
+      "category": "",
+      "grade": "2",
+      "academicYear": "2025",
+      "instructor": "原",
+      "courseType": null,
+      "classStyle": "",
+      "prerequisites": null,
+      "learningGoals": null,
+      "classFlow": null,
+      "outcomes": null,
+      "topics": [],
+      "tools": [],
+      "assignments": [],
+      "schedule": [],
+      "suitableFor": null,
+      "images": []
+    },
+    {
+      "id": "timetable-2026-cd8ac8502e3a",
+      "title": "AI基礎",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "成田"
+    },
+    {
+      "id": "timetable-2026-d270faca81b5",
+      "title": "AI応用2",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "工藤健吾"
+    },
+    {
+      "id": "timetable-2026-7c236f587c7f",
+      "title": "AI開発[B]",
+      "summary": "",
+      "category": "",
+      "grade": "3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "工藤健吾"
+    },
+    {
+      "id": "timetable-2026-4804deae132e",
+      "title": "Blender1",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "澤井"
+    },
+    {
+      "id": "timetable-2026-44ed82f6a5bc",
+      "title": "Blender3",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "大澤"
+    },
+    {
+      "id": "timetable-2026-2eb042050ba3",
+      "title": "C#1・2",
+      "summary": "",
+      "category": "",
+      "grade": "1・2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "蒲田"
+    },
+    {
+      "id": "timetable-2026-4373540549f4",
+      "title": "CAD/CAM演習1",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "西川"
+    },
+    {
+      "id": "timetable-2026-ceeea01e84a1",
+      "title": "CAD/CAM演習3",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "西川"
+    },
+    {
+      "id": "timetable-2026-295c2d4dd092",
+      "title": "FPS1・3",
+      "summary": "",
+      "category": "",
+      "grade": "1・2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "辻"
+    },
+    {
+      "id": "timetable-2026-53fd9515c021",
+      "title": "FTG1・3",
+      "summary": "",
+      "category": "",
+      "grade": "1・2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "ビックマンプロジェクト"
+    },
+    {
+      "id": "timetable-2026-cc9e70625970",
+      "title": "HTML/CSS",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "萩原"
+    },
+    {
+      "id": "timetable-2026-b12291256456",
+      "title": "Illustrator1・3",
+      "summary": "",
+      "category": "",
+      "grade": "1・2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "深沢"
+    },
+    {
+      "id": "timetable-2026-633aeb07a032",
+      "title": "Java2",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "松山"
+    },
+    {
+      "id": "timetable-2026-4828e60247c1",
+      "title": "Linux",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "細川聡"
+    },
+    {
+      "id": "timetable-2026-caf937c52f79",
+      "title": "MOBA1・3",
+      "summary": "",
+      "category": "",
+      "grade": "1・2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "細川亮"
+    },
+    {
+      "id": "timetable-2026-cddd5e2403a4",
+      "title": "PHP2",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "細川聡"
+    },
+    {
+      "id": "timetable-2026-01f03296685c",
+      "title": "Photoshop1・3",
+      "summary": "",
+      "category": "",
+      "grade": "1・2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "中野"
+    },
+    {
+      "id": "timetable-2026-092d90651130",
+      "title": "Python1",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "成田"
+    },
+    {
+      "id": "timetable-2026-4b4ce71430a5",
+      "title": "Python3",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "成田"
+    },
+    {
+      "id": "timetable-2026-a7056a455639",
+      "title": "SQL",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "細川聡"
+    },
+    {
+      "id": "timetable-2026-03bda3713667",
+      "title": "Unity1",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "蒲田"
+    },
+    {
+      "id": "timetable-2026-26670ed1f3f5",
+      "title": "VR制作1・3・[E]",
+      "summary": "",
+      "category": "",
+      "grade": "1・2・3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "小野寺"
+    },
+    {
+      "id": "timetable-2026-e8a55246e835",
+      "title": "WEB制作・WEB制作[D]",
+      "summary": "",
+      "category": "",
+      "grade": "2・3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "長濱"
+    },
+    {
+      "id": "timetable-2026-d9bc4bde5316",
+      "title": "eスポーツ基礎",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "PCCS"
+    },
+    {
+      "id": "timetable-2026-50881526df12",
+      "title": "eスポーツ配信2・配信[D]",
+      "summary": "",
+      "category": "",
+      "grade": "2・3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "PCCS"
+    },
+    {
+      "id": "timetable-2026-e490d2742bb5",
+      "title": "アルゴリズム1・2",
+      "summary": "",
+      "category": "",
+      "grade": "1・2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "レーザーシステム"
+    },
+    {
+      "id": "timetable-2026-dbdc33be080f",
+      "title": "イベント企画・運営2・[D]",
+      "summary": "",
+      "category": "",
+      "grade": "2・3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "eek"
+    },
+    {
+      "id": "timetable-2026-f7c2ca889b8d",
+      "title": "キャリアデザイン2",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "専任"
+    },
+    {
+      "id": "timetable-2026-0b53123b2db1",
+      "title": "キャリアデザイン4",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "専任"
+    },
+    {
+      "id": "timetable-2026-4990779a9a21",
+      "title": "ゲームデザイン1",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "斉藤"
+    },
+    {
+      "id": "timetable-2026-d692aabdeed5",
+      "title": "ゲームデザイン3",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "斉藤"
+    },
+    {
+      "id": "timetable-2026-39e6dca7d496",
+      "title": "ゲーム制作1・3・[E]",
+      "summary": "",
+      "category": "",
+      "grade": "1・2・3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "蒲田"
+    },
+    {
+      "id": "timetable-2026-7fedbb6bfd16",
+      "title": "コミュニケーション2",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "先名"
+    },
+    {
+      "id": "timetable-2026-5fb87623baaa",
+      "title": "システム設計",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "松山"
+    },
+    {
+      "id": "timetable-2026-7594684688b4",
+      "title": "システム開発2・[D]",
+      "summary": "",
+      "category": "",
+      "grade": "2・3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "成田"
+    },
+    {
+      "id": "timetable-2026-5158fbf32e33",
+      "title": "セキュリティマネジメント",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "阿部"
+    },
+    {
+      "id": "timetable-2026-0cffeffbfd54",
+      "title": "セキュリティ応用",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "齋藤"
+    },
+    {
+      "id": "timetable-2026-84803ae68cae",
+      "title": "セキュリティ概論",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "BSC・IBM"
+    },
+    {
+      "id": "timetable-2026-76e57d0538d8",
+      "title": "デザイン企画1",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "深沢"
+    },
+    {
+      "id": "timetable-2026-e28dbbe0821c",
+      "title": "デザイン制作2・[D]",
+      "summary": "",
+      "category": "",
+      "grade": "2・3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "菊池・深沢"
+    },
+    {
+      "id": "timetable-2026-fcca57427505",
+      "title": "デザイン基礎",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "菊池・深沢"
+    },
+    {
+      "id": "timetable-2026-a00e62dc863b",
+      "title": "デッサン1",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "戸山"
+    },
+    {
+      "id": "timetable-2026-5966d3ed1559",
+      "title": "デッサン3",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "戸山"
+    },
+    {
+      "id": "timetable-2026-2036a945cb1d",
+      "title": "デッサン[E]",
+      "summary": "",
+      "category": "",
+      "grade": "3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "戸山"
+    },
+    {
+      "id": "timetable-2026-d167a9f431d4",
+      "title": "ドローン基礎",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "CDP"
+    },
+    {
+      "id": "timetable-2026-f9f0659630d7",
+      "title": "ドローン応用2",
+      "summary": "",
+      "category": "",
+      "grade": "2・3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "CDP"
+    },
+    {
+      "id": "timetable-2026-54dc678abc7b",
+      "title": "ドローン応用[D]",
+      "summary": "",
+      "category": "",
+      "grade": "2・3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "CDP"
+    },
+    {
+      "id": "timetable-2026-e68b4d4ff9a9",
+      "title": "ネットワークシステム",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "細川聡"
+    },
+    {
+      "id": "timetable-2026-4bf4082c3f31",
+      "title": "プラットフォーム",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "小野寺"
+    },
+    {
+      "id": "timetable-2026-21c357ea47a7",
+      "title": "ポートフォリオ",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "深沢"
+    },
+    {
+      "id": "timetable-2026-f0cd53db2cf8",
+      "title": "モノづくり1",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "小川・阿部"
+    },
+    {
+      "id": "timetable-2026-53618024813d",
+      "title": "モノづくり3",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "橋口・阿部"
+    },
+    {
+      "id": "timetable-2026-a61fe4f4a920",
+      "title": "ロボット工学1",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "覺張"
+    },
+    {
+      "id": "timetable-2026-a0ff9814b9c2",
+      "title": "ロボット工学3",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "覺張"
+    },
+    {
+      "id": "timetable-2026-5d5fb862fb9d",
+      "title": "制御プログラミング基礎",
+      "summary": "",
+      "category": "",
+      "grade": "1年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "蒲田"
+    },
+    {
+      "id": "timetable-2026-61a4d15c0a42",
+      "title": "動画編集2・AfterEffects[C]・自由選択",
+      "summary": "",
+      "category": "",
+      "grade": "2・3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "中野"
+    },
+    {
+      "id": "timetable-2026-2dcf151b660b",
+      "title": "卒業制作[C]",
+      "summary": "",
+      "category": "",
+      "grade": "3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "専任"
+    },
+    {
+      "id": "timetable-2026-ebd96d7058dc",
+      "title": "卒業制作[D]",
+      "summary": "",
+      "category": "",
+      "grade": "3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "専任"
+    },
+    {
+      "id": "timetable-2026-6406c4810c4b",
+      "title": "情報セキュリティ演習2・[E]",
+      "summary": "",
+      "category": "",
+      "grade": "2・3年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "阿部"
+    },
+    {
+      "id": "timetable-2026-bc8edc188d2b",
+      "title": "撮影基礎1・3",
+      "summary": "",
+      "category": "",
+      "grade": "1・2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "松田"
+    },
+    {
+      "id": "timetable-2026-7e1688958f87",
+      "title": "進級制作3",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "専任"
+    },
+    {
+      "id": "timetable-2026-67b72a4955b2",
+      "title": "進級制作4",
+      "summary": "",
+      "category": "",
+      "grade": "2年",
+      "classStyle": "",
+      "academicYear": "2026",
+      "instructor": "専任"
+    }
+  ]
+}
